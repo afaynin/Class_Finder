@@ -1,0 +1,19 @@
+{
+  "name": "empty_class_finder",
+  "version": "1.0.0",
+  "description": "Puppeteer script to search for empty classes on CUNY Global Search",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "puppeteer",
+    "cuny",
+    "scraper"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}
